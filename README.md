@@ -54,6 +54,10 @@ CLIENT_URL=http://localhost:5173
 VITE_API_URL=http://localhost:3001
 VITE_SOCKET_URL=http://localhost:3001
 ```
+## Contributors
+
+- [Aayush Dhawan](https://github.com/Aayush20072701)
+- [Aastha Gupta](https://github.com/aasthaguptaa06)
 
 ## Services to Set Up (all free)
 1. **MongoDB** → mongodb.com (free M0 cluster)
